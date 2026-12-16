@@ -11,9 +11,6 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-plugins {
-    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-}
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
@@ -24,4 +21,11 @@ dependencyResolutionManagement {
 
 rootProject.name = "SmartParking"
 include(":app")
- 
+include(":core")
+include(":domain")
+include(":network")
+include(":database")
+include(":data")
+include(":feature:van-list")
+include(":feature:van-detail")
+include(":feature:check-in")
